@@ -1,0 +1,61 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+7
+T_lunes
+1
+0
+11
+T_miercoles
+1
+0
+9
+T_viernes
+1
+0
+6
+1
+8
+promedio
+1
+0
+4
+1
+29
+'ingrese el tiempo del lunes'
+5
+1
+7
+T_lunes
+4
+1
+33
+'coloque el tiempo del miercoles'
+5
+1
+11
+T_miercoles
+4
+1
+30
+'digame el tiempo del viernes'
+5
+1
+9
+T_viernes
+6
+1
+8
+promedio
+37
+(T_lunes + T_miercoles + T_viernes)/3
+4
+1
+33
+'el tiempo promedio es', promedio
+1

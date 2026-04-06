@@ -1,0 +1,35 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+2
+10
+P_original
+1
+0
+11
+total_pagar
+1
+0
+4
+1
+41
+'coloque el precio original de la compra'
+5
+1
+10
+P_original
+6
+1
+11
+total_pagar
+17
+P_original * 0.85
+4
+1
+54
+'total a apagar despues del descuento es', total_pagar
+1

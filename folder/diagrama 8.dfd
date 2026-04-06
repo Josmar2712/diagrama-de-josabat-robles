@@ -1,0 +1,39 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+5
+kilos
+1
+0
+7
+libras 
+1
+0
+17
+Factor_Conversion
+7
+2.20462
+4
+1
+32
+'cuanto seria el peso en killos'
+5
+1
+5
+kilos
+6
+1
+7
+libras 
+23
+kilos*Factor_Conversion
+4
+1
+30
+'el peso en libras es', libras
+1

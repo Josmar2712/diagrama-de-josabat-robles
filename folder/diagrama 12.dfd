@@ -1,0 +1,65 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+7
+N_niños
+1
+0
+7
+N_niñas
+1
+0
+13
+total_alumnos
+1
+0
+6
+2
+10
+porc_niños
+1
+0
+10
+porc_niñas
+1
+0
+4
+1
+43
+'proporcione el numero de niños en la aula'
+5
+1
+7
+N_niños
+4
+1
+43
+'proporcione el numero de niñas en el aula'
+5
+1
+7
+N_niñas
+6
+3
+13
+total_alumnos
+18
+N_niños + N_niñas 
+10
+porc_niños
+27
+(N_niños/total_alumnos)*100
+10
+porc_niñas
+27
+(N_niñas/total_alumnos)*100
+4
+1
+39
+'advertencia no hay alumnos registrado'
+1

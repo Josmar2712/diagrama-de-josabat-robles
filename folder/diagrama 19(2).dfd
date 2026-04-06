@@ -1,0 +1,47 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+5
+horas
+1
+0
+10
+valor_hora
+1
+0
+6
+sueldo
+1
+0
+4
+1
+40
+'digame la cantidad de horas trabajadas'
+5
+1
+5
+horas
+4
+1
+37
+'cuanto es el valor pagado por horas'
+5
+1
+11
+valor_horas
+6
+1
+6
+sueldo
+18
+horas* valor_horas
+4
+1
+30
+'el sueldo semanal es', sueldo
+1

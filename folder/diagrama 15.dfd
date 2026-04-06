@@ -1,0 +1,39 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+12
+total_compra
+1
+0
+15
+total_descuento
+1
+0
+20
+porcentaje_descuento
+4
+0.15
+4
+1
+45
+'cual es el total de la compra sin descuento'
+5
+1
+12
+total_compra
+6
+1
+15
+total_descuento
+39
+total_compra* (1- porcentaje_descuento)
+4
+1
+52
+'el total con descuento del 15% es', total_descuento
+1

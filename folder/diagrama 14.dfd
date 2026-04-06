@@ -1,0 +1,39 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+14
+costo_producto
+1
+0
+12
+precio_venta
+1
+0
+19
+porsentaje_ganancia
+4
+0.30
+4
+1
+30
+'cual es el costo de producto'
+5
+1
+14
+costo_producto
+6
+1
+12
+precio_venta
+41
+costo_producto*  (1+ porsentaje_ganancia)
+4
+1
+61
+'el precio de venta para el 30% de ganancia es', precio_venta
+1

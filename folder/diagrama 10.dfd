@@ -1,0 +1,39 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+7
+dolares
+1
+0
+17
+pesos_Colombianos
+1
+0
+8
+T_cambio
+7
+3828.37
+4
+1
+51
+'proporcione la cantidad de dolares estadounideses'
+5
+1
+7
+dolares
+6
+1
+17
+pesos_Colombianos
+17
+dolares* T_cambio
+4
+1
+57
+'la cantidad en pesos Colombianos es', pesos_Colombianos 
+1

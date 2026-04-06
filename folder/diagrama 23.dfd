@@ -1,0 +1,85 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+7
+sueldo1
+1
+0
+7
+sueldo2
+1
+0
+7
+sueldo3
+1
+0
+6
+3
+9
+N_sueldo1
+1
+0
+9
+N_sueldo2
+1
+0
+9
+N_sueldo3
+1
+0
+4
+1
+26
+'el sueldo del empleado 1'
+5
+1
+7
+sueldo1
+4
+1
+26
+'el sueldo del empleado 2'
+5
+1
+7
+sueldo2
+4
+1
+26
+'el sueldo del empleado 3'
+5
+1
+7
+sueldo3
+6
+3
+9
+N_sueldo1
+14
+sueldo1 * 1.10
+9
+N_sueldo2
+14
+sueldo2 * 1.12
+9
+N_sueldo3
+14
+sueldo3 * 1.15
+4
+1
+40
+'nuevo sueldo del empleado 1', N_sueldo1
+4
+1
+40
+'nuevo sueldo del empleado 2', N_sueldo2
+4
+1
+40
+'nuevo sueldo del empleado 3', N_sueldo3
+1

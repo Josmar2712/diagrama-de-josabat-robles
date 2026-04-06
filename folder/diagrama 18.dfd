@@ -1,0 +1,47 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+7
+cateto1
+1
+0
+6
+cateto
+1
+0
+10
+hipotenusa
+1
+0
+4
+1
+36
+'coloque el valor del primer cateto'
+5
+1
+7
+cateto1
+4
+1
+37
+'coloque el valor del segundo catete'
+5
+1
+7
+cateto2
+6
+1
+10
+hipotenusa
+43
+((cateto1 * cateto1) + (cateto2 * cateto2))
+4
+1
+55
+'la hipotenusa del triangulo rectangulo es', hipotenusa
+1

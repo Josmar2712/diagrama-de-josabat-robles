@@ -1,0 +1,223 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+7
+Exa_mat
+1
+0
+6
+t1_mat
+1
+0
+6
+t2_mat
+1
+0
+6
+3
+6
+t3_mat
+1
+0
+15
+prom_tarea_mat 
+1
+0
+5
+N_mat
+1
+0
+4
+1
+32
+'nota del examen de matematicas'
+5
+1
+7
+Exa_mat
+4
+1
+29
+'nota tarea 1 de matematicas'
+5
+1
+6
+t1_mat
+4
+1
+29
+'nota tarea 2 de matematicas'
+5
+1
+6
+t2_mat
+4
+1
+29
+'nota tarea 3 de matematicas'
+5
+1
+6
+t3_mat
+6
+2
+14
+prom_tarea_mat
+28
+(t1_mat + t2_mat + t3_mat)/3
+5
+N_mat
+42
+(Exa_mat * 0.90) + (prom_tarea_mat * 0.10)
+6
+3
+7
+Exa_fis
+1
+0
+6
+t1_fis
+1
+0
+6
+t2_fis
+1
+0
+6
+2
+11
+P_tarea_fis
+1
+0
+5
+N_fis
+1
+0
+4
+1
+27
+'nota del examen de fisica'
+5
+1
+7
+Exa_fis
+4
+1
+25
+'nota de tarea de fisica'
+5
+1
+6
+ti_fis
+4
+1
+27
+'nota de tarea 2 de fisica'
+5
+1
+6
+t2_fis
+6
+2
+11
+P_tarea_fis
+19
+(t1_fis + t2_fis)/2
+5
+N_fis
+39
+(Exa_fis * 0.80) + (P_tarea_fis * 0.20)
+6
+3
+7
+Exa_qui
+1
+0
+6
+t1_qui
+1
+0
+6
+t2_qui
+1
+0
+6
+3
+6
+t3_qui
+1
+0
+11
+P_tarea_qui
+1
+0
+5
+N_qui
+1
+0
+4
+1
+28
+'nota del examen de quimica'
+5
+1
+7
+Exa_qui
+4
+1
+25
+'nota tarea 1 de quimica'
+5
+1
+6
+t1_qui
+4
+1
+25
+'nota tarea 2 de quimica'
+5
+1
+6
+t2_qui
+4
+1
+25
+'nota tarea 3 de quimica'
+5
+1
+6
+t3_qui
+6
+2
+11
+P_tarea_qui
+28
+(t1_qui + t2_qui + t3_qui)/3
+5
+N_qui
+39
+(Exa_qui * 0.85) + (P_tarea_qui * 0.15)
+6
+1
+9
+P_general
+25
+(N_mat + N_fis + N_qui)/3
+4
+1
+34
+'nota final de matematicas', N_mat
+4
+1
+29
+'nota final de fisica', N_fis
+4
+1
+30
+'nota final de quimica', N_qui
+1

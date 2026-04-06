@@ -1,0 +1,39 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+9
+P_sin_iva
+1
+0
+9
+P_con_iva
+1
+0
+14
+porcentaje_iva
+4
+0.13
+4
+1
+40
+'indique el precio del articulo sin iva'
+5
+1
+9
+P_sin_iva
+6
+1
+9
+P_con_iva
+30
+P_sin_iva* (1+ Porcentaje_iva)
+4
+1
+40
+'el precio con 13% de iva es', P_con_iva
+1

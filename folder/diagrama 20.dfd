@@ -1,0 +1,61 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+11
+sueldo_base
+1
+0
+12
+total_ventas
+1
+0
+8
+comision
+1
+0
+6
+1
+13
+total_recibir
+1
+0
+4
+1
+24
+'ingrese su sueldo base'
+5
+1
+11
+sueldo_base
+4
+1
+38
+'coloque el total de ventas realizada'
+5
+1
+12
+total_ventas
+6
+2
+8
+comision
+19
+total_ventas * 0.10
+13
+total_recibir
+22
+sueldo_base + comision
+4
+1
+33
+'dinero de comision es', comision
+4
+1
+45
+'total a recibir en el mes es', total_recibir
+1

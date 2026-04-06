@@ -1,0 +1,101 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+4
+inv1
+1
+0
+4
+inv2
+1
+0
+4
+inv3
+1
+0
+6
+3
+5
+total
+1
+0
+5
+porc1
+1
+0
+5
+porc2
+1
+0
+6
+1
+5
+porc3
+1
+0
+4
+1
+32
+'invercin de la primera persona'
+5
+1
+4
+inv1
+4
+1
+33
+'invercion de la segunda persona'
+5
+1
+4
+inv2
+4
+1
+33
+'inversion de la tercera persona'
+5
+1
+4
+inv3
+6
+3
+5
+total
+17
+inv1+ inv2 + inv3
+5
+porc1
+16
+(inv1/total)*100
+5
+porc2
+16
+(inv2/total)*100
+6
+1
+5
+porc3
+16
+(inv3/total)*100
+4
+1
+25
+'total invertido', total 
+4
+1
+29
+'porcentaje persona 1', porc1
+4
+1
+29
+'porcentaje persona 2', porc2
+4
+1
+29
+'porcentaje persona 3', porc3
+1

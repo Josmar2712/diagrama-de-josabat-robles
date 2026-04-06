@@ -1,0 +1,61 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+1
+B
+1
+0
+1
+A
+1
+0
+9
+Perimetro
+1
+0
+6
+1
+4
+area
+1
+0
+4
+1
+32
+'cual es la base del rectangulo'
+5
+1
+1
+B
+4
+1
+34
+'cual es la altura del rectangulo'
+5
+1
+1
+A
+6
+2
+9
+Perimetro
+10
+2* (B + A)
+4
+area
+5
+B * A
+4
+1
+43
+'el Perimetro del rectangulo es', Perimetro
+4
+1
+33
+'el area del rectangulo es', area
+1
